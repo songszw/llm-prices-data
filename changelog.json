@@ -1,6 +1,14 @@
 {
  "events": [
   {
+   "date": "2026-11-28",
+   "type": "change",
+   "vendor": "xAI",
+   "title": "Grok Build 0.1 removed from xAI pricing page",
+   "detail": "All other Grok prices unchanged (4.7/4.6/4.5/4.3 verified). Build model discontinued.",
+   "source": "https://docs.x.ai/docs/pricing"
+  },
+  {
    "date": "2026-11-26",
    "type": "change",
    "vendor": "OpenAI",

@@ -2685,7 +2685,7 @@
       "api_id": "grok-build-0.1",
       "vendor": "xAI",
       "released": "2026",
-      "summary": "Entry-level model for high-volume builds.",
+      "summary": "⚠ Removed from xAI official page Nov 2026. Entry-level model for high-volume builds.",
       "free_tier": "No free tier",
       "input": 1.0,
       "output": 2.0,
@@ -2732,7 +2732,8 @@
           "cache_write_short": null,
           "cache_write_long": null
         }
-      ]
+      ],
+      "deprecated": "2026-11"
     },
     {
       "slug": "qwen3.8-flagship-pricing",
