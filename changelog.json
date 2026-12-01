@@ -1,6 +1,17 @@
 {
  "events": [
   {
+   "date": "2026-12-01",
+   "type": "change",
+   "vendor": "Google",
+   "title": "⚔ DOUBLE DOUBLING DAY: Argon + Carbon both $2/$10 → $4/$20 (+100%)",
+   "detail": "Both flagship reasoning models doubled on the same day. This is the largest single-day API price increase in Google's history. External sources confirm standard rates now in effect.",
+   "source": "https://aistudio.google.com/docs/pricing",
+   "old": "2.00/10.00",
+   "new": "4.00/20.00",
+   "delta": "+100% (x2)"
+  },
+  {
    "date": "2026-11-28",
    "type": "change",
    "vendor": "xAI",
