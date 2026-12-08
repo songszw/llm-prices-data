@@ -1,6 +1,14 @@
 {
  "events": [
   {
+   "date": "2026-12-07",
+   "type": "change",
+   "vendor": "Google",
+   "title": "Argon DEPRECATED Dec 15 + 3 new models (Live/Live-Translate/Omni 1.2)",
+   "detail": "Argon doubled Dec 1, then deprecated Dec 15 — API routes to Carbon. Added gemini-4-live ($0.75/$3), live-translate ($3.50), omni-1.2-flash. Price history preserved for Argon/Carbon doubling.",
+   "source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
    "date": "2026-12-01",
    "type": "change",
    "vendor": "Google",
