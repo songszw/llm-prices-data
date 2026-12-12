@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-12",
+  "updated": "2026-12-07",
   "source_note": "Data from official Google AI pricing docs, captured 2026-09-24. Verify before citing.",
   "models": [
     {
@@ -5464,6 +5464,28 @@
           "How much does Gemini 4 Live cost?",
           "$0.75/$3.0 per 1M tokens."
         ]
+      ],
+      "prices": [
+        {
+          "modality": "audio",
+          "tier": "standard",
+          "context_band": "base",
+          "region": "global",
+          "variant": null,
+          "unit": "per_1m_tokens",
+          "currency": "USD",
+          "direction": "bidirectional",
+          "input": 0.75,
+          "output": 3.0,
+          "cache_read": 0.005,
+          "primary": true,
+          "valid_from": "2026-12-11",
+          "source": {
+            "url": "https://aistudio.google.com/docs/pricing",
+            "verified_at": "2026-12-11",
+            "snippet": "gemini-4-live $0.75/$3.00/$0.005"
+          }
+        }
       ]
     },
     {
@@ -5485,6 +5507,27 @@
           "How much does Gemini 4 Live Translate cost?",
           "$3.5/$3.5 per 1M tokens."
         ]
+      ],
+      "prices": [
+        {
+          "modality": "audio",
+          "tier": "standard",
+          "context_band": "base",
+          "region": "global",
+          "variant": null,
+          "unit": "per_1m_tokens",
+          "currency": "USD",
+          "direction": "bidirectional",
+          "input": 3.5,
+          "output": 3.5,
+          "primary": true,
+          "valid_from": "2026-12-11",
+          "source": {
+            "url": "https://aistudio.google.com/docs/pricing",
+            "verified_at": "2026-12-11",
+            "snippet": "gemini-4-live-translate $3.50"
+          }
+        }
       ]
     },
     {
@@ -5493,10 +5536,10 @@
       "api_id": "omni-1.2-flash",
       "vendor": "Google",
       "released": "2026-12",
-      "summary": "Next-generation video generation and editing model supporting up to 15 seconds.",
+      "summary": "Next-generation video generation model — $1.50/$9.00 per 1M tokens, supporting up to 15 seconds.",
       "free_tier": "Not available",
-      "input": null,
-      "output": null,
+      "input": 1.5,
+      "output": 9.0,
       "cache": null,
       "extras": [
         "Video generation model — pricing structure to be verified."
@@ -5506,6 +5549,27 @@
           "How much does Gemini Omni 1.2 Flash cost?",
           "Pricing to be verified."
         ]
+      ],
+      "prices": [
+        {
+          "modality": "video",
+          "tier": "standard",
+          "context_band": "base",
+          "region": "global",
+          "variant": null,
+          "unit": "per_1m_tokens",
+          "currency": "USD",
+          "direction": "bidirectional",
+          "input": 1.5,
+          "output": 9.0,
+          "primary": true,
+          "valid_from": "2026-12-11",
+          "source": {
+            "url": "https://aistudio.google.com/docs/pricing",
+            "verified_at": "2026-12-11",
+            "snippet": "omni-1.2-flash $1.50/$9.00"
+          }
+        }
       ]
     }
   ]
