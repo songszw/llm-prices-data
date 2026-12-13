@@ -1,6 +1,14 @@
 {
  "events": [
   {
+   "date": "2026-12-12",
+   "type": "add",
+   "vendor": "OpenAI",
+   "title": "GPT-6.3 launched: Astra + Healthcare ($8/$40)",
+   "detail": "GPT-6.3 generation arrives at same pricing as 6.2 — $8/$40 for Astra and Healthcare variant. OpenAI's rapid iteration continues (6.0→6.1→6.2→6.3 in 3 months).",
+   "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
    "date": "2026-12-07",
    "type": "change",
    "vendor": "Google",

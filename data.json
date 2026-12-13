@@ -5571,6 +5571,100 @@
           }
         }
       ]
+    },
+    {
+      "slug": "openai-gpt-6.3-astra-pricing",
+      "name": "GPT-6.3 Astra",
+      "api_id": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "released": "2026-12",
+      "summary": "GPT-6.3 flagship — same $8/$40 as 6.2 Astra. Next generation at unchanged pricing.",
+      "free_tier": "No free tier",
+      "input": 8.0,
+      "output": 40.0,
+      "cache": 0.4,
+      "batch_input": 4.0,
+      "batch_output": 20.0,
+      "prices": [
+        {
+          "modality": "text",
+          "tier": "standard",
+          "context_band": "base",
+          "region": "global",
+          "variant": null,
+          "unit": "per_1m_tokens",
+          "currency": "USD",
+          "direction": "bidirectional",
+          "input": 8.0,
+          "output": 40.0,
+          "cache_read": 0.4,
+          "primary": true,
+          "valid_from": "2026-12-12",
+          "source": {
+            "url": "https://developers.openai.com/api/docs/pricing",
+            "verified_at": "2026-12-12",
+            "snippet": "gpt-6.3-astra $8.0 $40.0 $0.4"
+          }
+        }
+      ],
+      "extras": [
+        "$8.0/$40.0 per 1M tokens",
+        "Same price as 6.2 generation",
+        "Batch: ${round(i/2,2)}/${round(o/2,2)}"
+      ],
+      "faq": [
+        [
+          "How much does GPT-6.3 Astra cost?",
+          "$8.0 per 1M input and $40.0 per 1M output — same as 6.2 generation."
+        ]
+      ]
+    },
+    {
+      "slug": "openai-gpt-6.3-astra-healthcare-pricing",
+      "name": "GPT-6.3 Astra Healthcare",
+      "api_id": "gpt-6.3-astra-healthcare",
+      "vendor": "OpenAI",
+      "released": "2026-12",
+      "summary": "GPT-6.3 Astra healthcare specialization — same $8/$40 as base model.",
+      "free_tier": "No free tier",
+      "input": 8.0,
+      "output": 40.0,
+      "cache": 0.4,
+      "batch_input": 4.0,
+      "batch_output": 20.0,
+      "prices": [
+        {
+          "modality": "text",
+          "tier": "standard",
+          "context_band": "base",
+          "region": "global",
+          "variant": null,
+          "unit": "per_1m_tokens",
+          "currency": "USD",
+          "direction": "bidirectional",
+          "input": 8.0,
+          "output": 40.0,
+          "cache_read": 0.4,
+          "primary": true,
+          "valid_from": "2026-12-12",
+          "source": {
+            "url": "https://developers.openai.com/api/docs/pricing",
+            "verified_at": "2026-12-12",
+            "snippet": "gpt-6.3-astra-healthcare $8.0 $40.0 $0.4"
+          }
+        }
+      ],
+      "extras": [
+        "$8.0/$40.0 per 1M tokens",
+        "Same price as 6.2 generation",
+        "Batch: ${round(i/2,2)}/${round(o/2,2)}"
+      ],
+      "faq": [
+        [
+          "How much does GPT-6.3 Astra Healthcare cost?",
+          "$8.0 per 1M input and $40.0 per 1M output — same as 6.2 generation."
+        ]
+      ]
     }
   ]
 }
